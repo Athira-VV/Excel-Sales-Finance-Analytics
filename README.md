@@ -11,9 +11,9 @@ The project covers customer performance analysis, market performance tracking, p
 
 ### Project Objectives
 
-1. Create a Customer Performance Report.
-2. Conduct a Market Performance vs Target Analysis.
-3. Generate a Top 10 Products by YoY Growth % Report.
+1. Create a Customer Performance Report - https://github.com/Athira-VV/Excel-Sales-Finance-Analytics/blob/main/Customer%20Performance%20Report.pdf
+2. Conduct a Market Performance vs Target Analysis - https://github.com/Athira-VV/Excel-Sales-Finance-Analytics/blob/main/Market%20Performance%20vs%20Target.pdf
+3. Generate a Top 10 Products by YoY Growth % Report - 
 4. Create a Division-Level Performance Report.
 5. Develop a Top & Bottom 5 Products Report based on quantity sold.
 6. Identify the Top 5 Countries by Net Sales in 2021.
