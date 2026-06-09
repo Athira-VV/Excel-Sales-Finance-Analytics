@@ -13,10 +13,10 @@ The project covers customer performance analysis, market performance tracking, p
 
 1. Create a Customer Performance Report - https://github.com/Athira-VV/Excel-Sales-Finance-Analytics/blob/main/Customer%20Performance%20Report.pdf
 2. Conduct a Market Performance vs Target Analysis - https://github.com/Athira-VV/Excel-Sales-Finance-Analytics/blob/main/Market%20Performance%20vs%20Target.pdf
-3. Generate a Top 10 Products by YoY Growth % Report - 
-4. Create a Division-Level Performance Report.
-5. Develop a Top & Bottom 5 Products Report based on quantity sold.
-6. Identify the Top 5 Countries by Net Sales in 2021.
+3. Generate a Top 10 Products by YoY Growth % Report - https://github.com/Athira-VV/Excel-Sales-Finance-Analytics/blob/main/Top%2010%20Products%20By%20YoY%20Growth%20%25.pdf
+4. Create a Division-Level Performance Report - https://github.com/Athira-VV/Excel-Sales-Finance-Analytics/blob/main/Division%20level%20report.pdf
+5. Develop a Top & Bottom 5 Products Report based on quantity sold - https://github.com/Athira-VV/Excel-Sales-Finance-Analytics/blob/main/Top%20%26%20Bottom%205%20Products%20by%20quantity%20sold.pdf
+6. Identify the Top 5 Countries by Net Sales in 2021 - https://github.com/Athira-VV/Excel-Sales-Finance-Analytics/blob/main/Top%205%20Countries%20by%20Net%20Sales%20in%202021.pdf
 
 ### Purpose of Sales Analytics
 
@@ -42,10 +42,10 @@ Empower businesses to monitor, evaluate, and improve sales performance through d
 
 ### Project Objectives
 
-1. Create a Profit & Loss Report by Fiscal Year.
-2. Create a Profit & Loss Report by Fiscal Month.
-3. Generate a Profit & Loss Report by Market.
-4. Analyze Gross Margin Percentage by Quarter.
+1. Create a Profit & Loss Report by Fiscal Year - https://github.com/Athira-VV/Excel-Sales-Finance-Analytics/blob/main/P%20%26%20L%20By%20Fiscal%20Year.pdf
+2. Create a Profit & Loss Report by Fiscal Month - https://github.com/Athira-VV/Excel-Sales-Finance-Analytics/blob/main/P%20%26%20L%20By%20Fiscal%20Month.pdf
+3. Generate a Profit & Loss Report by Market - https://github.com/Athira-VV/Excel-Sales-Finance-Analytics/blob/main/P%20%26%20L%20for%20Markets.pdf
+4. Analyze Gross Margin Percentage by Quarter - https://github.com/Athira-VV/Excel-Sales-Finance-Analytics/blob/main/GM%25%20by%20Quarters.pdf
 
 ### Purpose of Finance Analytics
 
